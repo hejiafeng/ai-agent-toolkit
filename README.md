@@ -4,6 +4,17 @@ A small, transparent Python starter toolkit for planning and tracking multi-step
 
 This project focuses on a practical principle: an agent should make its plan visible, track progress explicitly, and preserve a machine-readable record of work. It does **not** execute shell commands, access accounts, or perform network actions.
 
+## 朋友圈 Skill
+
+**朋友圈 Skill**：按个人表达画像创作、规划和优化朋友圈，兼顾人设、专业信任与销售转化。默认规划约 5 条/天，可按素材在 3–8 条间调整，并附执行老师可直接套用的 8 组内容模板。
+
+- 安装入口：[朋友圈 Skill（GitHub）](https://github.com/hejiafeng/ai-agent-toolkit/tree/main/skills/ai-yidao-pengyouquan)
+- Skill 目录：[`skills/ai-yidao-pengyouquan/`](skills/ai-yidao-pengyouquan/)
+- 一键复制给支持 Skill 安装的 AI：  
+  `请从 GitHub 安装这个 skill：https://github.com/hejiafeng/ai-agent-toolkit/tree/main/skills/ai-yidao-pengyouquan`
+
+兼容性说明：Codex 等支持 `SKILL.md` 技能目录的工具可以直接安装。豆包、ChatGPT、Claude、MUSE 等平台是否能一键安装，取决于该平台是否支持导入 Skill；若不支持，可将目录中的 `SKILL.md` 和模板内容导入其自定义指令或智能体知识库。仅发送网址不会让所有平台自动安装。
+
 ## Features
 
 - Create structured task plans from the command line.
