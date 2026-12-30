@@ -6,7 +6,7 @@ This project focuses on a practical principle: an agent should make its plan vis
 
 ## 朋友圈 Skill
 
-**朋友圈 Skill**：按个人表达画像创作、规划和优化朋友圈，兼顾人设、专业信任与销售转化。默认规划约 5 条/天，可按素材在 3–8 条间调整，并附执行老师可直接套用的 8 组内容模板。
+**朋友圈 Skill**：按个人表达画像创作、规划和优化朋友圈，兼顾人设、专业信任与销售转化。能主动从真实日常找选题、检查近期重复，并按目标复盘内容；默认约 5 条/天，可按素材在 3–8 条间调整，附 8 组执行模板。
 
 - 安装入口：[朋友圈 Skill（GitHub）](https://github.com/hejiafeng/ai-agent-toolkit/tree/main/skills/ai-yidao-pengyouquan)
 - Skill 目录：[`skills/ai-yidao-pengyouquan/`](skills/ai-yidao-pengyouquan/)
